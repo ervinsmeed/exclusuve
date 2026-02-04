@@ -1,0 +1,46 @@
+.registration {
+  display: flex;
+  gap: 60px;
+  .registration_left {
+    h2 {
+      font-size: 36px;
+      font-weight: 500;
+    }
+    input {
+      width: 370px;
+      height: 56px;
+      margin-top: 30px;
+      font-size: 16px;
+      padding-left: 10px;
+    }
+    .btn {
+      button {
+        width: 370px;
+        height: 56px;
+        background-color: #bd4444;
+        border-radius: 5px;
+        border: none;
+        margin-top: 35px;
+        font-size: 20px;
+        color: white;
+      }
+    }
+    .btn1 {
+      display: flex;
+      button {
+        width: 370px;
+        height: 56px;
+        margin-top: 20px;
+        font-size: 20px;
+        padding-left: 40px;
+      }
+      img {
+        width: 30px;
+        height: 25px;
+        position: relative;
+        right: 300px;
+        top: 37px;
+      }
+    }
+  }
+}

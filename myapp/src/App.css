@@ -1,0 +1,18 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+.app {
+  min-height: 100vh; /* минимальная высота экрана */
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1; /* main занимает всё свободное место */
+  display: flex;
+  flex-direction: column; /* чтобы внутренние элементы шли сверху вниз */
+}
